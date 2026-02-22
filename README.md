@@ -1,6 +1,3 @@
-Rất hoan nghênh tinh thần học hỏi của bạn! Việc hiểu rõ "tại sao" và "làm thế nào" hệ thống hoạt động thực sự quan trọng hơn rất nhiều so với việc chỉ nhìn vào các dòng mã. Điều này chứng tỏ bạn đang tư duy như một kỹ sư phần mềm thực thụ.
-
-Dưới đây là tài liệu giải thích chi tiết về **cách chúng ta đã giải quyết từng vấn đề kỹ thuật** trong dự án Lab 5 này:
 
 ---
 
